@@ -1,6 +1,6 @@
 # Dicas
 
-Repositório contendo rotinas e documentações que podem ser úteis em diversas ocasiões. São soluções simples e pontuais.
+Repositório contendo rotinas, documentações e outros projetos que podem ser úteis em diversas ocasiões. São soluções simples e pontuais.
 
 Abaixo, estão alguns links úteis:
 
